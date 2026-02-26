@@ -10,6 +10,7 @@ a:active { text-decoration: none!important; }
 }
 
 .topbar .icon{
+	display: inline-block;
 	padding: 10px;
 	border-radius: 5px;
 	background: #4c6ef5;
@@ -57,7 +58,7 @@ a:active { text-decoration: none!important; }
 }
 
 .banner{
-	background: linear-gradient(to top, #161414d8, #0c0b0b2c), url(img01.jpg);
+	background: linear-gradient(to top, #161414d8, #0c0b0b2c), url(https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600);
 	height: 100%;
 	width: 100%;
 	background-position: center;
@@ -110,7 +111,7 @@ a:active { text-decoration: none!important; }
 }
 
 .banner4{
-	background: linear-gradient(to top, #3204fdba, #9907facc), url(img06.jpg);
+	background: linear-gradient(to top, #3204fdba, #9907facc), url(https://images.unsplash.com/photo-1424847651672-bf20ad4d5e1e?w=1600);
 	height: 100%;
 	width: 100%;
 	background-position: center;
